@@ -1,6 +1,6 @@
 # calculadora
 
-Uma pequena biblioteca de funções aritiméticas em Python, criada para praticar o fluxo de Pull Request no GitHub.
+Uma pequena biblioteca de funções aritméticas em Python, criada para praticar o fluxo de Pull Request no GitHub.
 
 ## Funções
 
